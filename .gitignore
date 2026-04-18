@@ -1,10 +1,16 @@
+# Personal user data exclusions
+user_data/data/
+user_data/strategies/__pycache__/
+user_data/backtest_results/*.zip
+user_data/backtest_results/.last_result.json
+
 # Freqtrade rules
 config*.json
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
 logfile.txt
-user_data/*
+# user_data/*
 !user_data/strategy/sample_strategy.py
 !user_data/notebooks
 !user_data/models
