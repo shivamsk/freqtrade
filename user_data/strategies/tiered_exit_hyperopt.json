@@ -1,0 +1,34 @@
+{
+  "strategy_name": "TieredExitHyperopt",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.2
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "ema_fast": 27,
+      "ema_slow": 56,
+      "rsi_max": 71,
+      "rsi_min": 60
+    },
+    "sell": {
+      "atr_stop_mult": 2.4,
+      "atr_trail_mult": 3.5,
+      "tp1_r": 2.5,
+      "tp2_r": 4.8
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-04-18 21:04:39.100954+00:00"
+}
