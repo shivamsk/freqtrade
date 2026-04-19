@@ -9,6 +9,7 @@ config*.json
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+user_data/alert_service/alerts.db
 logfile.txt
 # user_data/*
 !user_data/strategy/sample_strategy.py
