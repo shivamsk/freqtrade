@@ -21,6 +21,9 @@ logfile.txt
 user_data/freqaimodels/*
 user_data/models/*
 user_data/notebooks/*
+!user_data/notebooks/walk_forward.py
+!user_data/notebooks/walk_forward_regime.py
+!user_data/notebooks/walk_forward_breakout.py
 freqtrade-plot.html
 freqtrade-profit-plot.html
 freqtrade/rpc/api_server/ui/*

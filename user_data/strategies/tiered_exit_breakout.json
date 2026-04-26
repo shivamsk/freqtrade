@@ -1,0 +1,30 @@
+{
+  "strategy_name": "TieredExitBreakout",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.2
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "donchian_period": 16,
+      "volume_mult": 1.4
+    },
+    "sell": {
+      "atr_stop_mult": 3.5,
+      "atr_trail_mult": 3.4
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-04-26 20:28:42.996879+00:00"
+}

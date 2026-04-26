@@ -1,0 +1,522 @@
+{
+  "windows": [
+    {
+      "label": "W01 2021-Q2 (top of 2021 bull)",
+      "is": {
+        "profit_pct": 162.82,
+        "sharpe": 0.767,
+        "sortino": 2.033,
+        "max_drawdown": 10.25,
+        "profit_factor": 3.06,
+        "trades": 37,
+        "wins": 21
+      },
+      "oos": {
+        "profit_pct": 7.81,
+        "sharpe": 1.406,
+        "sortino": -100.0,
+        "max_drawdown": 0.0,
+        "profit_factor": 0.0,
+        "trades": 3,
+        "wins": 3
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 15,
+          "volume_mult": 1.2
+        },
+        "sell": {
+          "atr_stop_mult": 3.3,
+          "atr_trail_mult": 2.8
+        }
+      },
+      "elapsed_s": 173.9
+    },
+    {
+      "label": "W02 2021-Q4 (pre-bear)",
+      "is": {
+        "profit_pct": 178.15,
+        "sharpe": 0.972,
+        "sortino": 2.769,
+        "max_drawdown": 6.56,
+        "profit_factor": 5.29,
+        "trades": 26,
+        "wins": 19
+      },
+      "oos": {
+        "profit_pct": -2.73,
+        "sharpe": -100.0,
+        "sortino": -100.0,
+        "max_drawdown": 2.73,
+        "profit_factor": 0.0,
+        "trades": 1,
+        "wins": 0
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 24,
+          "volume_mult": 1.7
+        },
+        "sell": {
+          "atr_stop_mult": 3.3,
+          "atr_trail_mult": 2.8
+        }
+      },
+      "elapsed_s": 168.0
+    },
+    {
+      "label": "W03 2022-Q2 (bear onset)",
+      "is": {
+        "profit_pct": 51.56,
+        "sharpe": 0.325,
+        "sortino": 2.063,
+        "max_drawdown": 11.17,
+        "profit_factor": 3.81,
+        "trades": 11,
+        "wins": 7
+      },
+      "oos": {
+        "profit_pct": -0.25,
+        "sharpe": -0.059,
+        "sortino": -100.0,
+        "max_drawdown": 1.02,
+        "profit_factor": 0.75,
+        "trades": 2,
+        "wins": 1
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 22,
+          "volume_mult": 1.7
+        },
+        "sell": {
+          "atr_stop_mult": 3.4,
+          "atr_trail_mult": 3.7
+        }
+      },
+      "elapsed_s": 158.9
+    },
+    {
+      "label": "W04 2022-Q4 (bear trough)",
+      "is": {
+        "profit_pct": 3.34,
+        "sharpe": 0.074,
+        "sortino": 0.462,
+        "max_drawdown": 5.72,
+        "profit_factor": 1.34,
+        "trades": 11,
+        "wins": 6
+      },
+      "oos": {
+        "profit_pct": 3.43,
+        "sharpe": 0.374,
+        "sortino": 5.105,
+        "max_drawdown": 3.3,
+        "profit_factor": 1.74,
+        "trades": 7,
+        "wins": 4
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 30,
+          "volume_mult": 1.6
+        },
+        "sell": {
+          "atr_stop_mult": 2.0,
+          "atr_trail_mult": 4.2
+        }
+      },
+      "elapsed_s": 155.1
+    },
+    {
+      "label": "W05 2023-Q2 (recovery)",
+      "is": {
+        "profit_pct": 8.28,
+        "sharpe": 0.155,
+        "sortino": 0.923,
+        "max_drawdown": 3.82,
+        "profit_factor": 1.59,
+        "trades": 14,
+        "wins": 7
+      },
+      "oos": {
+        "profit_pct": -0.68,
+        "sharpe": -0.128,
+        "sortino": -1.083,
+        "max_drawdown": 1.99,
+        "profit_factor": 0.66,
+        "trades": 3,
+        "wins": 1
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 20,
+          "volume_mult": 1.9
+        },
+        "sell": {
+          "atr_stop_mult": 2.4,
+          "atr_trail_mult": 4.4
+        }
+      },
+      "elapsed_s": 208.6
+    },
+    {
+      "label": "W06 2023-Q4 (accumulation)",
+      "is": {
+        "profit_pct": 5.76,
+        "sharpe": 0.168,
+        "sortino": 0.674,
+        "max_drawdown": 8.77,
+        "profit_factor": 1.34,
+        "trades": 25,
+        "wins": 11
+      },
+      "oos": {
+        "profit_pct": -6.38,
+        "sharpe": -1.116,
+        "sortino": -10.773,
+        "max_drawdown": 10.23,
+        "profit_factor": 0.44,
+        "trades": 13,
+        "wins": 3
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 16,
+          "volume_mult": 2.0
+        },
+        "sell": {
+          "atr_stop_mult": 2.0,
+          "atr_trail_mult": 2.5
+        }
+      },
+      "elapsed_s": 207.6
+    },
+    {
+      "label": "W07 2024-Q2 (halving bull)",
+      "is": {
+        "profit_pct": 31.79,
+        "sharpe": 0.552,
+        "sortino": 3.298,
+        "max_drawdown": 5.2,
+        "profit_factor": 2.76,
+        "trades": 23,
+        "wins": 13
+      },
+      "oos": {
+        "profit_pct": -1.53,
+        "sharpe": -0.116,
+        "sortino": -0.836,
+        "max_drawdown": 5.61,
+        "profit_factor": 0.74,
+        "trades": 4,
+        "wins": 1
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 18,
+          "volume_mult": 1.9
+        },
+        "sell": {
+          "atr_stop_mult": 3.3,
+          "atr_trail_mult": 2.7
+        }
+      },
+      "elapsed_s": 194.3
+    },
+    {
+      "label": "W08 2024-Q4 (late bull)",
+      "is": {
+        "profit_pct": 38.99,
+        "sharpe": 0.45,
+        "sortino": 2.951,
+        "max_drawdown": 6.28,
+        "profit_factor": 2.44,
+        "trades": 25,
+        "wins": 13
+      },
+      "oos": {
+        "profit_pct": -1.09,
+        "sharpe": -0.068,
+        "sortino": -1.181,
+        "max_drawdown": 8.82,
+        "profit_factor": 0.89,
+        "trades": 6,
+        "wins": 2
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 18,
+          "volume_mult": 1.2
+        },
+        "sell": {
+          "atr_stop_mult": 2.9,
+          "atr_trail_mult": 4.4
+        }
+      },
+      "elapsed_s": 212.0
+    },
+    {
+      "label": "W09 2025-Q2 (chop)",
+      "is": {
+        "profit_pct": 14.71,
+        "sharpe": 0.324,
+        "sortino": 3.301,
+        "max_drawdown": 6.19,
+        "profit_factor": 2.38,
+        "trades": 18,
+        "wins": 9
+      },
+      "oos": {
+        "profit_pct": 10.8,
+        "sharpe": 0.933,
+        "sortino": 20.728,
+        "max_drawdown": 2.36,
+        "profit_factor": 2.43,
+        "trades": 14,
+        "wins": 8
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 24,
+          "volume_mult": 1.5
+        },
+        "sell": {
+          "atr_stop_mult": 2.0,
+          "atr_trail_mult": 3.1
+        }
+      },
+      "elapsed_s": 170.6
+    },
+    {
+      "label": "W10 2025-Q4 (chop)",
+      "is": {
+        "profit_pct": 45.92,
+        "sharpe": 0.82,
+        "sortino": 7.082,
+        "max_drawdown": 2.71,
+        "profit_factor": 4.0,
+        "trades": 26,
+        "wins": 18
+      },
+      "oos": {
+        "profit_pct": -3.86,
+        "sharpe": -4.632,
+        "sortino": -4.632,
+        "max_drawdown": 3.86,
+        "profit_factor": 0.0,
+        "trades": 4,
+        "wins": 0
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 21,
+          "volume_mult": 1.5
+        },
+        "sell": {
+          "atr_stop_mult": 2.4,
+          "atr_trail_mult": 2.8
+        }
+      },
+      "elapsed_s": 174.2
+    },
+    {
+      "label": "W11 2026-Q1 (recent)",
+      "is": {
+        "profit_pct": 33.94,
+        "sharpe": 0.712,
+        "sortino": 1.852,
+        "max_drawdown": 7.65,
+        "profit_factor": 3.14,
+        "trades": 21,
+        "wins": 13
+      },
+      "oos": {
+        "profit_pct": 2.0,
+        "sharpe": 0.289,
+        "sortino": -100.0,
+        "max_drawdown": 1.66,
+        "profit_factor": 2.2,
+        "trades": 3,
+        "wins": 2
+      },
+      "params": {
+        "roi": {
+          "0": 10
+        },
+        "stoploss": {
+          "stoploss": -0.2
+        },
+        "trailing": {
+          "trailing_stop": false,
+          "trailing_stop_positive": null,
+          "trailing_stop_positive_offset": 0.0,
+          "trailing_only_offset_is_reached": false
+        },
+        "max_open_trades": {
+          "max_open_trades": 3
+        },
+        "buy": {
+          "donchian_period": 16,
+          "volume_mult": 1.3
+        },
+        "sell": {
+          "atr_stop_mult": 2.6,
+          "atr_trail_mult": 3.5
+        }
+      },
+      "elapsed_s": 174.7
+    }
+  ],
+  "completed_at": "2026-04-22T11:15:12.773398"
+}

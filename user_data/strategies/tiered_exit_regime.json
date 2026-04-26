@@ -1,0 +1,30 @@
+{
+  "strategy_name": "TieredExitRegime",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.2
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "rsi_max": 76,
+      "rsi_min": 45
+    },
+    "sell": {
+      "atr_stop_mult": 2.6,
+      "atr_trail_mult": 4.0
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-04-20 19:39:12.098423+00:00"
+}
